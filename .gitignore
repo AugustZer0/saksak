@@ -1,0 +1,26 @@
+# ===== 공통 =====
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+# 환경변수: 어느 폴더든 무시, 예시 파일만 허용
+.env
+.env.*
+!.env.example
+
+# ===== Backend (Python) =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# ===== Frontend =====
+node_modules/
+.expo/
+dist/
+web-build/
