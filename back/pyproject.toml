@@ -7,7 +7,9 @@ requires-python = ">=3.14"
 dependencies = [
     "alembic>=1.20.1",
     "asyncpg>=0.32.0",
+    "cryptography>=51.0.1",
     "fastapi[standard]>=0.168.3",
+    "pwdlib[argon2]>=0.4.2",
     "pydantic-settings>=2.16.4",
     "sqlalchemy[asyncio]>=2.1.10",
 ]

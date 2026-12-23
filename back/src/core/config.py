@@ -14,6 +14,9 @@ class Settings(BaseSettings):
     DB_PORT: int = 5432
     DB_NAME: str = "saksak"
 
+    FERNET_KEY: SecretStr
+    HMAC_SECRET: SecretStr
+
     @property
     def database_url(self) -> str:
         return f"postgresql+asyncpg://{self.DB_USER}:{self.DB_PASSWORD.get_secret_value()}@{self.DB_HOST}:{self.DB_PORT}/{self.DB_NAME}"
