@@ -1,3 +1,6 @@
 {
-  "python.analysis.extraPaths": ["./back/src"]
+  "python.analysis.extraPaths": ["./back/src"],
+  "files.exclude": {
+    "**/__pycache__": true
+  }
 }
